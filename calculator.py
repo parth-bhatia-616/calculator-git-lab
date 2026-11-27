@@ -14,7 +14,9 @@ def multiply(a, b):
 
 
 def divide(a, b):
-    return a / b
+    if b == 0:
+        return "Error: division by zero"
+    return round(a / b, 2)
 
 
 if __name__ == "__main__":
